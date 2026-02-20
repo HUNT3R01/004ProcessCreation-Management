@@ -6,7 +6,7 @@ En Linux, crear un proceso no significa empezar un programa desde cero, sino clo
 El proceso de creación funciona de la siguiente manera:
  - Llamada al sistema: El programa principal ejecuta fork().
  - Clonación: En ese milisegundo, el SO hace una copia exacta de toda la memoria, las variables y el estado del programa. Ahora tenemos dos procesos idénticos corriendo al mismo tiempo.
- - Bifurcación del código: Para saber qué código debe ejecutar cada uno, revisamos el valor que devuelve fork():
+ - Separacion del código: Para saber qué código debe ejecutar cada uno, revisamos el valor que devuelve fork():
     Si devuelve 0, sabemos que estamos dentro del proceso Hijo.
     Si devuelve un número mayor a 0 estamos en el proceso Padre.
     Si devuelve -1, significa que hubo un error y el hijo no se creó.
